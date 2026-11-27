@@ -1,35 +1,11 @@
-YahyaCollege Survey Form
-This is a simple, responsive survey form created using HTML and CSS. The project is a demonstration of fundamental web development skills, specifically form creation, semantic HTML, and basic styling.
+# YahyaCollege Survey Form
 
-Features
-Responsive Design: The form is designed to be easily accessible and usable on various devices, from desktops to mobile phones.
+A responsive survey form demo built with HTML and CSS. It shows how to collect different kinds of input using text fields, radio buttons, checkboxes, and a dropdown.
 
-Form Validation: Includes required fields for name and email, as well as an age input with minimum and maximum values.
+- Required fields and email validation use built-in HTML controls.
+- The age field demonstrates minimum and maximum values.
+- The layout adapts to narrow screens.
 
-Radio Buttons & Checkboxes: Allows users to select single and multiple options.
+## Run locally
 
-Dropdown Menu: Provides a list of pre-defined roles for the user to choose from.
-
-Custom Styling: Styled with a clean, modern aesthetic using CSS.
-
-Technologies Used
-HTML5: For the structure and content of the survey form.
-
-CSS3: For all the styling, including colors, layout, and responsiveness.
-
-How to Use
-To view this project, simply clone the repository and open the index.html file in your web browser.
-
-Bash
-
-git clone https://github.com/your-username/your-repository-name.git
-Live Demo
-You can view a live demo of the project here.
-
-Author
-YahyaCollege - Initial work
-
-GitHub: [https://github.com/yahyeeee]
-
-License
-This project is licensed under the MIT License - see the LICENSE.md file for details.
+Download or clone the repository and open [index.html](index.html) in a browser. The styling is in [styles.css](styles.css).
